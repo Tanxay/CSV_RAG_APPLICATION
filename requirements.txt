@@ -9,3 +9,8 @@ python-dotenv
 langchain_ollama
 streamlit
 streamlit_chat
+pandas
+sentence-transformers
+langchain-huggingface
+rank_bm25
+flashrank
